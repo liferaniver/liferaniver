@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hey, I'm Lifer 👋
 
-<!--
-**liferaniver/liferaniver** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer · AI Enthusiast · Building cool stuff.
 
-Here are some ideas to get you started:
+### Currently working on
+- Lyn
+- AI and automation
+- iOS development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages & Tools
+
+[![My Skills](https://skillicons.dev/icons?i=swift,python,js,apple,vscode,git,github&theme=dark)](https://skillicons.dev)
+
+---
+
+*Building things. Breaking limits.*
