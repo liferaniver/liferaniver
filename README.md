@@ -9,7 +9,7 @@ Developer · AI Enthusiast · Building cool stuff.
 
 ### Languages & Tools
 
-[![My Skills](https://skillicons.dev/icons?i=swift,python,js,apple,vscode,git,github&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=swift,python,js,vscode,git,github&theme=dark)](https://skillicons.dev)
 
 ---
 
