@@ -1,5 +1,7 @@
 # Hey, I'm Lifer 👋
 
+<img align="right" src="./profile.gif" width="200" />
+
 Developer · AI Enthusiast · Building cool stuff.
 
 ### Currently working on
