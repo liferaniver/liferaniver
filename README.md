@@ -3,7 +3,7 @@
 Developer · AI Enthusiast · Building cool stuff.
 
 ### Currently working on
-- Lyn
+- Some cool stuff
 - AI and automation
 - iOS development
 
